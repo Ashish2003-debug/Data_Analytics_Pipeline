@@ -1,0 +1,59 @@
+Executive Summary
+
+Project Title: End-to-End Data Analytics Pipeline Using PCA and LDA
+
+Overview
+
+This project was conducted as part of the Data Analytics and Reporting (DAR) – Module 1 coursework. The primary objective was to design and implement a complete data analytics pipeline that demonstrates core data science concepts, including data exploration, preprocessing, feature selection, and analytical reporting using a real-world dataset.
+
+Dataset Description
+
+A real-world dataset containing more than 1000 records with a mix of numerical and categorical variables was selected from an open data repository. The dataset included missing values, outliers, and inconsistencies, making it suitable for demonstrating practical data preprocessing and analytical techniques. A continuous target variable was later transformed into categorical classes to enable classification-based analysis.
+
+Data Exploration and Preprocessing
+
+Initial data exploration was performed to understand dataset structure, distributions, and relationships between variables. Descriptive statistics, correlation analysis, and visualizations such as histograms and heatmaps were used to identify data quality issues.
+
+Data preprocessing involved:
+
+Handling missing values using appropriate imputation techniques
+
+Removing duplicate records
+
+Treating outliers using statistical methods
+
+Encoding categorical variables
+
+Standardizing numerical features
+
+Exporting a clean, reproducible dataset for further analysis
+
+These steps significantly improved data quality and reliability.
+
+Feature Selection and Dimensionality Reduction
+
+Two dimensionality reduction techniques were applied:
+
+Principal Component Analysis (PCA): Used to reduce feature dimensionality while preserving maximum variance. PCA helped simplify the dataset and improve computational efficiency.
+
+Linear Discriminant Analysis (LDA): Applied after creating categorical target classes. LDA maximized class separability and performed better for supervised classification scenarios.
+
+A comparative analysis showed that PCA is suitable for exploratory and unsupervised analysis, while LDA is more effective when labeled data is available.
+
+Analytics, Insights, and Recommendations
+
+Descriptive analytics and visualizations were used to extract meaningful insights from the processed data. Key relationships among features were identified, supporting data-driven decision-making.
+
+Key Recommendations:
+
+Apply systematic data cleaning to improve analytical accuracy
+
+Use PCA for variance preservation and noise reduction
+
+Prefer LDA for classification-based feature reduction
+
+Maintain reproducible pipelines for consistent results
+
+Conclusion
+
+This project successfully demonstrates an end-to-end data analytics workflow aligned with academic and industry standards. The implementation of preprocessing, PCA, and LDA techniques highlights strong foundational understanding of data analytics concepts. The methodology and insights generated can be extended to predictive modeling and advanced analytics in future work.
